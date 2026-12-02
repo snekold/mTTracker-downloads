@@ -4,7 +4,7 @@
 
 [![Скачать APK для Android](https://img.shields.io/badge/Android-Скачать_APK-26734D?style=for-the-badge)](https://github.com/snekold/mTTracker-downloads/releases/latest/download/mttracker.apk)
 
-[Все версии и что изменилось](https://github.com/snekold/mTTracker-downloads/releases) · Android 8.0 и новее
+**Android 8.0 и новее**
 
 ## Как выглядит
 
@@ -38,5 +38,3 @@
 1. Скачайте APK из последнего релиза и откройте его на Android.
 2. Если Android запросит разрешение на установку из выбранного источника, подтвердите его.
 3. Откройте mTTracker, нажмите **«Добавить виджет»**, выберите остановку и маршруты, затем размер **2×2** или **1×4**.
-
-[Сообщить о проблеме](https://github.com/snekold/mTTracker-downloads/issues/new) · Укажите модель телефона, версию Android и шаги, на которых возникла проблема.
